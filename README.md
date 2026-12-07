@@ -29,6 +29,11 @@ I'm a **Quality Architect** with 8+ years designing how teams test, release and 
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Twice, at Once, Eventually](https://ashenasserts.hashnode.dev/twice-at-once-eventually)
+- [Testing Who Can Do What](https://ashenasserts.hashnode.dev/testing-who-can-do-what)
+- [The Response Looked Fine. Was It?](https://ashenasserts.hashnode.dev/the-response-looked-fine)
+- [Foundations: From &quot;It Works&quot; to &quot;It Works for 500 Users](https://ashenasserts.hashnode.dev/performance-testing-foundations)
+- [Why a 200 Proves Less Than You Think](https://ashenasserts.hashnode.dev/why-a-200-proves-less-than-you-think)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>Colombo, Sri Lanka · BSc (Hons) Computer Science, First Class, University College Dublin</sub>
