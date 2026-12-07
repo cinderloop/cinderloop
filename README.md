@@ -15,6 +15,12 @@ I'm a **Quality Architect** with 8+ years designing how teams test, release and 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg"><img alt="Quality architecture: test strategy, release quality, mentoring. Automation frameworks: UI, API, accessibility and visual tests, CI. AI and LLM quality: RAG evaluation, LLM judges, AI test agents." src="./assets/focus-light.svg" width="100%"></picture>
 
+## Featured work
+
+<p><a href="https://github.com/cinderloop/playwright-framework-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-playwright-framework-template-dark.svg"><img alt="playwright-framework-template: Production-grade test framework: UI, API, accessibility and visual tests" src="./assets/project-playwright-framework-template-light.svg" width="100%"></picture></a></p>
+<p><a href="https://github.com/cinderloop/rag-evaluation-reference"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-rag-evaluation-reference-dark.svg"><img alt="rag-evaluation-reference: RAG evaluation with validated LLM judges and mutation testing" src="./assets/project-rag-evaluation-reference-light.svg" width="100%"></picture></a></p>
+<p><a href="https://github.com/cinderloop/performance-testing-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-performance-testing-lab-dark.svg"><img alt="performance-testing-lab: k6 load-testing lab on the OpenTelemetry Demo" src="./assets/project-performance-testing-lab-light.svg" width="100%"></picture></a></p>
+
 ## Latest writing · [AshenAsserts](https://ashenasserts.hashnode.dev)
 
 <!-- BLOG-POST-LIST:START -->
