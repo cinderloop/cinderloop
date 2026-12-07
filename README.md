@@ -23,14 +23,13 @@ Lately I work on the hardest testing problem around: proving AI products work. I
 <p><a href="https://github.com/cinderloop/rag-evaluation-reference"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-rag-evaluation-reference-dark.svg"><img alt="rag-evaluation-reference: RAG evaluation with validated LLM judges and mutation testing" src="./assets/project-rag-evaluation-reference-light.svg" width="100%"></picture></a></p>
 <p><a href="https://github.com/cinderloop/performance-testing-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-performance-testing-lab-dark.svg"><img alt="performance-testing-lab: k6 load-testing lab on the OpenTelemetry Demo" src="./assets/project-performance-testing-lab-light.svg" width="100%"></picture></a></p>
 
-## Latest writing · [AshenAsserts](https://ashenasserts.hashnode.dev)
+## Latest writing
 
+<table>
 <!-- BLOG-POST-LIST:START -->
-- [Twice, at Once, Eventually](https://ashenasserts.hashnode.dev/twice-at-once-eventually)
-- [Testing Who Can Do What](https://ashenasserts.hashnode.dev/testing-who-can-do-what)
-- [The Response Looked Fine. Was It?](https://ashenasserts.hashnode.dev/the-response-looked-fine)
-- [Foundations: From &quot;It Works&quot; to &quot;It Works for 500 Users](https://ashenasserts.hashnode.dev/performance-testing-foundations)
-- [Why a 200 Proves Less Than You Think](https://ashenasserts.hashnode.dev/why-a-200-proves-less-than-you-think)
 <!-- BLOG-POST-LIST:END -->
+</table>
+
+<a href="https://ashenasserts.hashnode.dev"><b>Read more on AshenAsserts →</b></a>
 
 <sub>Colombo, Sri Lanka · BSc (Hons) Computer Science, First Class, University College Dublin</sub>

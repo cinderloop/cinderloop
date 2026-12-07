@@ -13,4 +13,7 @@ jobs:
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://ashenasserts.hashnode.dev/rss.xml"
-          max_post_count: 5
+          max_post_count: 4
+          custom_tags: "cover/enclosure/url"
+          date_format: "mmm d, yyyy"
+          template: '<tr><td width="34%"><a href="$url"><img src="$cover" alt="$title" width="100%"></a></td><td valign="top"><a href="$url"><b>$title</b></a><br><sub>$date</sub><br><br>$description</td></tr>$newline'
