@@ -2,9 +2,9 @@
 
 <br>
 
-Former developer, now 8+ years in quality engineering. I design test strategy, build automation frameworks that teams actually adopt, and make the go/no-go call on releases. At **Tinder**, that meant protecting the experience of 75M+ monthly users.
+I started as a developer and moved into quality engineering, where I've spent the last 8+ years. I design test strategies, build automation frameworks that teams actually use, and make the call on whether a release is ready, on products used by millions.
 
-Lately I work on the hardest testing problem around: proving AI products work. I build evaluation suites for LLM and RAG features, and AI agents that plan, write and heal tests.
+These days I mostly work on AI: evaluation suites that show whether LLM and RAG features really work, and AI agents that help plan, write and maintain tests.
 
 <p>
 <a href="https://ashenjay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg"><img alt="ashenjay.com" src="./assets/btn-website-light.svg" height="40"></picture></a>&nbsp;
