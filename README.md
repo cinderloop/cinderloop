@@ -1,8 +1,10 @@
-<a href="https://ashenjay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Ashen J, Quality Architect. I design how teams know their software is ready to ship." src="./assets/banner-light.svg" width="100%"></picture></a>
+<a href="https://ashenjay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Ashen J, quality engineering and AI evals. I design how teams know their software is ready to ship." src="./assets/banner-light.svg" width="100%"></picture></a>
 
 <br>
 
-I'm a **Quality Architect** with 8+ years designing how teams test, release and trust their software, most recently at **Tinder**, and before that at Testlio, Appetiser Apps and Consenz. A former developer, I build automation frameworks from scratch, own release quality, and lately build evaluation suites and AI test agents for LLM features.
+Former developer, now 8+ years in quality engineering. I design test strategy, build automation frameworks that teams actually adopt, and make the go/no-go call on releases. At **Tinder**, that meant protecting the experience of 75M+ monthly users.
+
+Lately I work on the hardest testing problem around: proving AI products work. I build evaluation suites for LLM and RAG features, and AI agents that plan, write and heal tests.
 
 <p>
 <a href="https://ashenjay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg"><img alt="ashenjay.com" src="./assets/btn-website-light.svg" height="40"></picture></a>&nbsp;
@@ -13,7 +15,7 @@ I'm a **Quality Architect** with 8+ years designing how teams test, release and 
 
 ## What I do
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg"><img alt="Quality architecture: test strategy, release quality, mentoring. Automation frameworks: UI, API, accessibility and visual tests, CI. AI and LLM quality: RAG evaluation, LLM judges, AI test agents." src="./assets/focus-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg"><img alt="Quality strategy: test strategy, release quality, mentoring. Automation frameworks: UI, API, accessibility and visual tests, CI. AI and LLM quality: RAG evaluation, LLM judges, AI test agents." src="./assets/focus-light.svg" width="100%"></picture>
 
 ## Featured work
 
