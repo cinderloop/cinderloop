@@ -15,18 +15,7 @@ I'm a **Quality Architect** with 8+ years designing how teams test, release and 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg"><img alt="Quality architecture: test strategy, release quality, mentoring. Automation frameworks: UI, API, accessibility and visual tests, CI. AI and LLM quality: RAG evaluation, LLM judges, AI test agents." src="./assets/focus-light.svg" width="100%"></picture>
 
-## Featured work
-
-<p>
-<a href="https://github.com/cinderloop/playwright-framework-template"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-playwright-framework-template-dark.svg"><img alt="playwright-framework-template: Playwright + TypeScript framework with UI, API, accessibility and visual tests" src="./assets/card-playwright-framework-template-light.svg" width="49%"></picture></a>
-<a href="https://github.com/cinderloop/rag-evaluation-reference"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rag-evaluation-reference-dark.svg"><img alt="rag-evaluation-reference: RAG evaluation with validated LLM judges and mutation testing" src="./assets/card-rag-evaluation-reference-light.svg" width="49%"></picture></a>
-</p>
-<p>
-<a href="https://github.com/cinderloop/performance-testing-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-performance-testing-lab-dark.svg"><img alt="performance-testing-lab: k6 load-testing lab against the OpenTelemetry Demo" src="./assets/card-performance-testing-lab-light.svg" width="49%"></picture></a>
-<a href="https://ashenasserts.hashnode.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ashenasserts-dark.svg"><img alt="AshenAsserts: my blog on testing and quality" src="./assets/card-ashenasserts-light.svg" width="49%"></picture></a>
-</p>
-
-## Latest writing
+## Latest writing · [AshenAsserts](https://ashenasserts.hashnode.dev)
 
 <!-- BLOG-POST-LIST:START -->
 - [Twice, at Once, Eventually](https://ashenasserts.hashnode.dev/twice-at-once-eventually)
