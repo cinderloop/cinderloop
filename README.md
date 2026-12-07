@@ -1,4 +1,4 @@
-<a href="https://ashenjay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Ashen J, quality engineering and AI evals. I design how teams know their software is ready to ship." src="./assets/banner-light.svg" width="100%"></picture></a>
+<a href="https://ashenjay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img alt="Ashen J, Quality Architect and AI evals. I design how teams know their software is ready to ship." src="./assets/banner-light.svg" width="100%"></picture></a>
 
 <br>
 
